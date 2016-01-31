@@ -1,0 +1,1 @@
+KnightPeripherals is a [Minecraft](//minecraft.net) mod created by KnightMiner. It is an addon for the popular mod [ComputerCraft](//computercraft.info) to add peripherals which a lot of other peripheral mods seemed to be lacking.

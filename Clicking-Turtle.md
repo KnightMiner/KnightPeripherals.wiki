@@ -22,9 +22,10 @@ A fuel cost can be set in the config to make the turtle require fuel to right cl
 
 ### Result
 
-The turtle will return `true` after one tick if it clicked on the block. Note that this in unrelated to if the block can actually be clicked, as some modded blocks don't properly return `true` when right clicked.
+If successful, the turtle will wait about 1 tick and return `true` plus an additional "clicked" Boolean. "clicked" will be `true` if the block could actually be clicked, and false if it could not; though note that some mode added blocks will incorrectly return `false` when they are clicked (such as Tinkers' Construct Oreberries).
 
 If the function cannot right click, it will return `false` plus one of the following reasons:
 
 * `No block at target`: The target block is air, the clicking turtle can only right click blocks.
 * `Not enough fuel`: A fuel cost was enabled in the config, and the turtle does not have enough fuel to right click.
+* `Click event canceled`: Another mod canceled the click. The mod may be blocking clicks at this area, or is doing another function.

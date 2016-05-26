@@ -29,7 +29,7 @@ If the function cannot place TNT, it will return `false` plus one of the followi
 
 The explode function causes the turtle to blow up, destroying itself. The explosion will trigger player kills. The following explode function is available:
 
-* `explode()`: Blows up the turtle
+* `explode()`: Blows up the turtle after a short delay
 
 #### Result
 

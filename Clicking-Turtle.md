@@ -10,11 +10,12 @@ To create a clicking turtle, simply craft a turtle with a turtle claw. A turtle 
 
 In order to use the clicking function, the turtle must first be wrapped using [`peripheral.wrap( String side )`](http://www.computercraft.info/wiki/Peripheral.wrap). The wrapped peripheral exposes the following functions:
 
+* `getClickDelay()`: Returns the delay for clicking from the config, this is mainly if something requires time sensitive clicking
 * `click( [ Boolean sneak ] )`: Right clicks the block in front of the turtle
 * `clickUp( [ Boolean sneak ] )`: Right clicks the block above the turtle
 * `clickDown( [ Boolean sneak ] )`: Right clicks the block below the turtle
 
-The parameter `sneak` determines whether the turtle should be sneaking. It defaults to `false`.
+For click commands, the parameter `sneak` determines whether the turtle should be sneaking. It defaults to `false`. In addition, there will be a short delay after clicking to prevent abuse.
 
 ### Fuel
 
